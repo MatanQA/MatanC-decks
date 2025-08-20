@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genway Pilot Plan</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .slide-container {
+            position: relative;
+            background-color: #ffffff;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            width: 100%;
+            max-width: 960px;
+            aspect-ratio: 16 / 9; /* Standard slide aspect ratio */
+        }
+
+        .slide {
+            width: 100%;
+            height: 100%;
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            padding: 3rem 4rem;
+        }
+
+        .slide.active {
+            display: flex;
+        }
+
+        .navigation {
+            position: absolute;
+            bottom: 2rem;
+            right: 2rem;
+            display: flex;
+            gap: 1rem;
+        }
+
+        .nav-btn {
+            background-color: #4f46e5;
+            color: #ffffff;
+            font-weight: 600;
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            transition: all 0.2s;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .nav-btn:hover:not(:disabled) {
+            background-color: #4338ca;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        .nav-btn:disabled {
+            background-color: #d1d5db;
+            color: #9ca3af;
+            cursor: not-allowed;
+            box-shadow: none;
+        }
+
+        .highlight-card {
+            background-color: #f9fafb;
+            padding: 1.5rem;
+            border-radius: 1rem;
+            border: 1px solid #e5e7eb;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+            margin-bottom: 1.5rem;
+        }
+        
+        .bullet-point {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 0.75rem;
+        }
+
+        .bullet-icon {
+            color: #4f46e5;
+            flex-shrink: 0;
+            margin-right: 0.75rem;
+        }
+
+        .timeline-item {
+            display: grid;
+            grid-template-columns: 80px 1fr;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            align-items: center;
+        }
+        
+        .timeline-date {
+            font-weight: 600;
+            color: #4f46e5;
+            text-align: right;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-8">
+
+    <div class="slide-container relative w-full max-w-4xl bg-white rounded-3xl shadow-2xl">
+
+        <!-- Slide 1: Title -->
+        <div id="slide-1" class="slide active">
+            <h1 class="text-6xl font-extrabold text-gray-900 mb-4 text-center">Genway Pilot Plan</h1>
+            <h2 class="text-3xl font-semibold text-indigo-600 text-center">Female Churn Case in Dating</h2>
+            <div class="absolute bottom-10 left-10 text-gray-500 font-light text-sm">
+                A new approach to research challenges.
+            </div>
+        </div>
+
+        <!-- Slide 2: Problem Statement -->
+        <div id="slide-2" class="slide">
+            <h2 class="text-4xl font-bold text-gray-900 mb-8">The Challenge: Why Genway?</h2>
+            <ul class="space-y-6 text-lg text-gray-700">
+                <li class="bullet-point">
+                    <span class="bullet-icon">
+                        <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                    </span>
+                    <p><strong>Recruitment challenges:</strong> Securing a stable flow of participants is difficult due to low show-up rates.</p>
+                </li>
+                <li class="bullet-point">
+                    <span class="bullet-icon">
+                        <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                    </span>
+                    <p><strong>Language barriers:</strong> Difficulty understanding non-English inputs and low-quality English interviews.</p>
+                </li>
+                <li class="bullet-point">
+                    <span class="bullet-icon">
+                        <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                    </span>
+                    <p><strong>Resource constraints:</strong> Traditional interviews are time-intensive for both researchers and product managers.</p>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Slide 3: Success Criteria -->
+        <div id="slide-3" class="slide">
+            <h2 class="text-4xl font-bold text-gray-900 mb-8">Success Criteria: What We'll Measure</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="highlight-card">
+                    <h3 class="text-xl font-bold text-indigo-600 mb-2">Scale & Conversion</h3>
+                    <p class="text-sm text-gray-600"><strong>Goal:</strong> Achieve a completion rate similar to surveys ($0.13\%$), targeting 10–20 completes in the Philippines.</p>
+                </div>
+                <div class="highlight-card">
+                    <h3 class="text-xl font-bold text-indigo-600 mb-2">User Experience</h3>
+                    <p class="text-sm text-gray-600"><strong>Goal:</strong> Ensure participants understand the AI. Success means $\ge 50\%$ complete without help and $<20\%$ report frustration.</p>
+                </div>
+                <div class="highlight-card">
+                    <h3 class="text-xl font-bold text-indigo-600 mb-2">Data Reliability</h3>
+                    <p class="text-sm text-gray-600"><strong>Goal:</strong> Ensure output is useful. Success means $\ge 80\%$ of completes pass QA and provide sufficient detail for analysis.</p>
+                </div>
+                <div class="highlight-card">
+                    <h3 class="text-xl font-bold text-indigo-600 mb-2">Toolkit Integration</h3>
+                    <p class="text-sm text-gray-600"><strong>Goal:</strong> Determine Genway's role. Is it a high-scale, low-touch option, or can it replace human-moderated interviews?</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slide 4: Timeline -->
+        <div id="slide-4" class="slide">
+            <h2 class="text-4xl font-bold text-gray-900 mb-8">Pilot Timeline: Female Churn</h2>
+            <div class="space-y-6">
+                <div class="timeline-item">
+                    <div class="timeline-date">Aug 17–19</div>
+                    <div class="flex-1 bg-gray-50 p-4 rounded-xl border-l-4 border-indigo-500">
+                        <p class="font-semibold text-gray-800">Human-Moderated Interviews</p>
+                        <p class="text-sm text-gray-600">10-15 interviews in the Philippines to set a baseline.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">Aug 27</div>
+                    <div class="flex-1 bg-gray-50 p-4 rounded-xl border-l-4 border-indigo-500">
+                        <p class="font-semibold text-gray-800">Genway Pilot Launch</p>
+                        <p class="text-sm text-gray-600">Deploy Genway in the Philippines, Greece, and Ukraine. Target: 10-20 completes in PH, 20 in GR/UA.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">Sept 10</div>
+                    <div class="flex-1 bg-gray-50 p-4 rounded-xl border-l-4 border-indigo-500">
+                        <p class="font-semibold text-gray-800">Insights Validation</p>
+                        <p class="text-sm text-gray-600">Launch a survey to validate insights from the Genway interviews in the Philippines. Target: 100 responses.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Conclusion & Recommendation -->
+        <div id="slide-5" class="slide">
+            <h2 class="text-4xl font-bold text-gray-900 mb-8">Recommendations</h2>
+            <div class="space-y-4 text-xl text-gray-700">
+                <p>Based on our criteria, we will be able to determine:</p>
+                <ul class="list-disc list-inside space-y-2 pl-4">
+                    <li>Whether Genway can serve as a **reliable, high-scale, low-touch** option for research.</li>
+                    <li>The quality of data collected in **non-English markets** using localized AI interviewers.</li>
+                    <li>The value proposition of Genway compared to our **current methods** (interviews and surveys).</li>
+                </ul>
+                <p class="mt-6 text-center text-indigo-700 font-semibold">
+                    This pilot will provide clear guidance on where Genway can best serve our research needs.
+                </p>
+            </div>
+        </div>
+
+        <!-- Navigation Buttons -->
+        <div class="navigation">
+            <button id="prev-btn" class="nav-btn">Previous</button>
+            <button id="next-btn" class="nav-btn">Next</button>
+        </div>
+
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const slides = document.querySelectorAll('.slide');
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+            let currentSlideIndex = 0;
+
+            /**
+             * Updates the visibility of slides and the state of navigation buttons.
+             * @param {number} index - The index of the slide to display.
+             */
+            const showSlide = (index) => {
+                // Ensure the index is within the valid range
+                if (index >= slides.length) {
+                    currentSlideIndex = slides.length - 1;
+                } else if (index < 0) {
+                    currentSlideIndex = 0;
+                } else {
+                    currentSlideIndex = index;
+                }
+
+                // Hide all slides
+                slides.forEach(slide => {
+                    slide.classList.remove('active');
+                });
+
+                // Show the current slide
+                slides[currentSlideIndex].classList.add('active');
+
+                // Update button states
+                prevBtn.disabled = currentSlideIndex === 0;
+                nextBtn.disabled = currentSlideIndex === slides.length - 1;
+            };
+
+            // Event listener for the next button
+            nextBtn.addEventListener('click', () => {
+                showSlide(currentSlideIndex + 1);
+            });
+
+            // Event listener for the previous button
+            prevBtn.addEventListener('click', () => {
+                showSlide(currentSlideIndex - 1);
+            });
+
+            // Initial call to set up the first slide
+            showSlide(currentSlideIndex);
+        });
+    </script>
+
+</body>
+</html>
